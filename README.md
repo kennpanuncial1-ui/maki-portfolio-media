@@ -1,3 +1,9 @@
-# Maki Panuncial portfolio media
+# Maki Panuncial portfolio
 
-Images and video used on Kenn Marie "Maki" Panuncial's portfolio website. Served via jsDelivr CDN.
+Images, video and code for Kenn Marie "Maki" Panuncial's startup VA portfolio.
+
+- `ghl-portfolio.html`: paste this whole file into a GoHighLevel Custom JS/HTML element. Add `#startup`, `#ops` or `#va` to the page link to switch role versions.
+- `maki-*.jpg / .png / .mp4`: the images and video, served via jsDelivr CDN.
+- `artifact-source.html`: source of the published portfolio page.
+
+Keep this repository public so the images load on the GHL page.
